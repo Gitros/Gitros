@@ -1,13 +1,29 @@
-# 💫 About Me:
-👋 About Me<br>I'm an enthusiastic IT Business Application Developer currently studying and honing my skills in software development. I'm passionate about building practical and user-friendly applications, and I'm always looking for new opportunities to grow and learn.<br><br>🚀 Currently Working On:<br>🛠️ Ordering App: Developing a comprehensive ordering system using C# .NET, focusing on efficiency and user experience.<br>💻 Tech Stack:<br>Languages & Frameworks: C# (.NET), JavaScript, PHP<br>Frontend: React, HTML, CSS<br>Backend: .NET MVC<br>Other Skills: IT Administration<br>🎯 Professional Experience:<br>IT Administrator at Piccolo Ropczyce: Gaining hands-on experience in IT infrastructure and support.<br>🌱 Learning & Growth:<br>Expanding my knowledge in React, .NET, and full-stack development.<br>Staying curious and exploring new technologies to broaden my skill set.<br>👀 Open to Opportunities:<br>I'm currently looking for a new job where I can apply my skills, contribute to exciting projects, and continue to grow as a developer. If you have an opportunity or want to collaborate, feel free to reach out!
+# Jakub Owczarek
 
+**Full-stack Developer (.NET)** at Ideo, a software house in Rzeszów, Poland.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jakub-owczarek47/)
+I build web applications for clients: mostly the .NET backend (APIs, data models, database migrations) and an admin panel in Nuxt/Vue. I work directly with clients, take part in task analysis and estimates, and like proposing my own solutions.
 
-# 💻 Tech Stack:
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=flat&logo=csharp&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=flat&logo=php&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat&logo=typescript&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=flat&logo=microsoftazure&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat&logo=amazon-aws&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=flat&logo=.net&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=flat&logo=vite&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=flat&logo=vuedotjs&logoColor=%234FC08D) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=flat&logo=SASS&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=flat&logo=bootstrap&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=flat&logo=microsoft%20sql%20server&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat&logo=mongodb&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=flat&logo=postgresql&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=flat&logo=figma&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=flat&logo=adobe%20photoshop&logoColor=white) ![Gimp](https://img.shields.io/badge/Gimp-657D8B?style=flat&logo=gimp&logoColor=FFFFFF) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=flat&logo=adobe%20illustrator&logoColor=white) ![Adobe XD](https://img.shields.io/badge/Adobe%20XD-470137?style=flat&logo=Adobe%20XD&logoColor=#FF61F6) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Gitros&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+Azure AZ-104 certified, currently studying for AZ-305 and growing towards cloud and DevOps.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+[Portfolio](https://portfolio-rosy-iota-29.vercel.app) · [LinkedIn](https://www.linkedin.com/in/jakub-owczarek47/)
+
+## Featured projects
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [OrderingApp](https://github.com/OrderingApp/RestaurantOrderingAppSolution) | Waiter assistance system for a restaurant: table and takeaway orders, kitchen printouts, billing. Built by a 5-person team, I was the project lead and backend developer. | .NET 8, EF Core, SQL Server, Keycloak, Next.js |
+| [ActivityGuard](https://github.com/Gitros/activity-guard) | Proof of concept of a user activity and audit logging system with correlation IDs and an admin panel. | .NET, EF Core, React, TypeScript |
+| [DbMetaTool](https://github.com/Gitros/DbMetaTool-x1) | CLI tool that exports Firebird 5.0 database metadata to SQL scripts and rebuilds databases from them. | .NET 8, Firebird |
+| [Supplement Store](https://github.com/Gitros/MobileAplication) | Store API in Clean Architecture with CQRS and validation pipeline, plus a React Native mobile app. | .NET 10, MediatR, FluentValidation, PostgreSQL, React Native |
+
+## Tech I work with
+
+**Daily at work:** C#, .NET / ASP.NET Core, EF Core, PostgreSQL, TypeScript, Vue / Nuxt, Docker, Kubernetes, GitLab CI, Grafana, Postman
+
+**Also:** SQL Server, React, Next.js, Azure, xUnit, Keycloak, ASP.NET MVC, PHP / Laravel
+
+## Education
+
+- Computer Science (BEng, part-time), WSB-NLU, 2023–2027
+- IT Technician, ZSAT Ropczyce
