@@ -6,7 +6,7 @@ I build web applications for clients: mostly the .NET backend (APIs, data models
 
 Azure AZ-104 certified, currently studying for AZ-305 and growing towards cloud and DevOps.
 
-[Portfolio](https://portfolio-rosy-iota-29.vercel.app) · [LinkedIn](https://www.linkedin.com/in/jakub-owczarek47/)
+[Portfolio](https://jakub-owczarek.vercel.app) · [LinkedIn](https://www.linkedin.com/in/jakub-owczarek47/)
 
 ## Featured projects
 
