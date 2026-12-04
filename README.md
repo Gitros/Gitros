@@ -15,7 +15,7 @@ Azure AZ-104 certified, currently studying for AZ-305 and growing towards cloud 
 | [OrderingApp](https://github.com/OrderingApp/RestaurantOrderingAppSolution) | Waiter assistance system for a restaurant: table and takeaway orders, kitchen printouts, billing. Built by a 5-person team, I was the project lead and backend developer. | .NET 8, EF Core, SQL Server, Keycloak, Next.js |
 | [ActivityGuard](https://github.com/Gitros/activity-guard) | Proof of concept of a user activity and audit logging system with correlation IDs and an admin panel. | .NET, EF Core, React, TypeScript |
 | [DbMetaTool](https://github.com/Gitros/DbMetaTool-x1) | CLI tool that exports Firebird 5.0 database metadata to SQL scripts and rebuilds databases from them. | .NET 8, Firebird |
-| [Supplement Store](https://github.com/Gitros/MobileAplication) | Store API in Clean Architecture with CQRS and validation pipeline, plus a React Native mobile app. | .NET 10, MediatR, FluentValidation, PostgreSQL, React Native |
+| [Supplement Store](https://github.com/Gitros/supplement-store) | Store API in Clean Architecture with CQRS and validation pipeline, plus a React Native mobile app. | .NET 10, MediatR, FluentValidation, PostgreSQL, React Native |
 
 ## Tech I work with
 
